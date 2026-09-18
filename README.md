@@ -12,6 +12,5 @@ culturama/
 ├─ css/
 │  ├─ style.css
 ├─ img/
-│  ├─ index.css
-│  ├─ index.js
+│  ├─ img.png
 ├─ README.md

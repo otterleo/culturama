@@ -5,8 +5,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pesquisa Online</title>
-
 </head>
+
+<header>
+    <h1>Pesquisa online</h1>
+</header>
+<section>
+    <form action="" method="get">
+        <fieldset>
+
+            <legend>Dados pessoais:</legend>
+            <label for="userName">Nome:</label>
+            <input type="text" name="userName" required>
+            <br>
+
+            <label for="userAge">Idade:</label>
+            <input type="number" name="userAge" required min="12" max="100">
+            <br>
+
+            <label for="userBirthDate">Data de nascimento:</label>
+            <input type="date" name="userBirthDate">
+            <br>
+
+            <label for="userEmail">Email:</label>
+            <input type="email" name="userEmail" required>
+            <br>
+
+            <label for="userPhoneNumber">Telefone:</label>
+            <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="(xx)xxxx-xxxx">
+            <br>
+
+            <label for="userImage">Upload de foto:</label>
+            <input type="file" accept="image/*" name="userImage" required>
+            <br>
+
+
+
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+</section>
 
 <body>
 

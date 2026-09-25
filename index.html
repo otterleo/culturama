@@ -42,7 +42,7 @@
 
 
         </fieldset>-->
-        <fieldset>
+        <!--<fieldset>
             <legend>Perfil:</legend>
             <p>Gênero</p>
             <input type="radio" name="userGender" value="feminino">
@@ -92,12 +92,32 @@
                 <option value="sergipe">Sergipe</option>
                 <option value="tocantins">Tocantins</option>
             </select>
+
+        <label for="userCity">Cidade: </label>
+        <input type="text" name="userCity" required>
+        <br>
+        </fieldset>            -->
+
+        <fieldset>
+            <legend>Hábitos:</legend>
+            <p>Redes Sociais:</p>
             <br>
-            <label for="userCity">Cidade: </label>
-            <input type="text" name="userCity" required>
+            <input type="checkbox" name="social" value="facebook">
+            <label for="facebook">Facebook</label>
+            <br>
+            <input type="checkbox" name="social" value="instagram">
+            <label for="instagram">Instagram</label>
+            <br>
+            <input type="checkbox" name="social" value="linkedin">
+            <label for="linkedin">LinkedIn</label>
+            <br>
+            <input type="checkbox" name="social" value="twitter">
+            <label for="twitter">X </label>
 
 
+            <br>
         </fieldset>
+
 
         <button type="submit">Enviar</button>
     </form>

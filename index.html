@@ -12,7 +12,7 @@
 </header>
 <section>
     <form action="" method="get">
-        <fieldset>
+        <!--    <fieldset>
 
             <legend>Dados pessoais:</legend>
             <label for="userName">Nome:</label>
@@ -39,6 +39,62 @@
             <input type="file" accept="image/*" name="userImage" required>
             <br>
 
+
+
+        </fieldset>-->
+        <fieldset>
+            <legend>Perfil:</legend>
+            <p>Gênero</p>
+            <input type="radio" name="userGender" value="feminino">
+            <label for="userGender">Feminino</label>
+
+            <input type="radio" name="userGender" value="masculino">
+            <label for="userGender">Masculino</label>
+
+            <input type="radio" name="userGender" value="naoInformado">
+            <label for="userGender">Prefiro não informar</label>
+            <br>
+            <label for="maritalStatus">Estado civil:</label>
+            <select name="maritalStatus">
+                <option value="naoInformado">Casado</option>
+                <option value="casado">Casado</option>
+                <option value="solteiro">Solteiro</option>
+                <option value="divorciado">Divorciado</option>
+                <option value="uniaoEstavel">União estavel</option>
+            </select>
+            <br>
+            <label for="userState">Estado</label>
+            <select name="userState" required>
+                <option value="alagoas">Alagoas</option>
+                <option value="amapa">Amapá</option>
+                <option value="amazonas">Amazonas</option>
+                <option value="bahia">Bahia</option>
+                <option value="ceara">Ceará</option>
+                <option value="distritoFedaral">Distrito Federal</option>
+                <option value="espiritoSantp">Espirito Santo</option>
+                <option value="goias">Goiás</option>
+                <option value="maranhao">Maranhão</option>
+                <option value="matoGrossoDoSul">Mato Grosso do Sul</option>
+                <option value="matoGrosso">Mato Grosso</option>
+                <option value="minasGerais">Minas Gerais</option>
+                <option value="para">Pará</option>
+                <option value="paraiba">Paraíba</option>
+                <option value="parana">Paraná</option>
+                <option value="peranbuco">Pernambuco</option>
+                <option value="piaui">Piauí</option>
+                <option value="rioDeJaneiro">Rio de Janeiro</option>
+                <option value="rioGrandeDoNorte">Rio Grande do Norte</option>
+                <option value="rioGrandeDoSul">Rio Grande do Sul</option>
+                <option value="rondonia">Rondônia</option>
+                <option value="roraima">Roraima</option>
+                <option value="santaCatatina">Santa Catarina</option>
+                <option value="saoPaulo">São Paulo</option>
+                <option value="sergipe">Sergipe</option>
+                <option value="tocantins">Tocantins</option>
+            </select>
+            <br>
+            <label for="userCity">Cidade: </label>
+            <input type="text" name="userCity" required>
 
 
         </fieldset>

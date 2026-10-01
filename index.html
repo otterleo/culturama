@@ -27,12 +27,12 @@
             <input id="birth" type="date" name="userBirthDate">
             <br>
 
-            <label for="userEmail">Email:</label>
-            <input type="email" name="userEmail" required>
+            <label for="email">Email:</label>
+            <input id="email" type="email" name="userEmail" required>
             <br>
 
-            <label for="userPhoneNumber">Telefone:</label>
-            <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="(xx)xxxx-xxxx">
+            <label for="phoneNumber">Telefone:</label>
+            <input id="phoneNumber" type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="(xx)xxxx-xxxx">
             <br>
 
             <label for="userImage">Upload de foto:</label>
@@ -114,6 +114,22 @@
             <input id="twitter" type="checkbox" name="social" value="twitter">
             <label for="twitter">X </label>
             <br>
+            <label for="musicalStyle">Estilo musical:</label>
+            <input id="musicalStyle" name="musicalStyle" type="text" list="styleType">
+            <datalist id="styleType">
+                <option value="Rock">
+                <option value="Pop">
+                <option value="Sertanejo">
+                <option value="MPB">
+                <option value="Eletrônica">
+                <option value="Classica">
+                <option value="Jazz">
+                </option>
+
+                <br>
+                <label for="color">Cor preferida:</label>
+                <input id="color" type="text" name="userColor">
+                <br>
         </fieldset>
 
 

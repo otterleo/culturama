@@ -42,6 +42,7 @@
 
 
         </fieldset>
+        <br>
         <fieldset>
             <legend>Perfil:</legend>
             <p>Gênero</p>
@@ -97,7 +98,7 @@
             <input type="text" name="userCity" required>
             <br>
         </fieldset>
-
+        <br>
         <fieldset>
             <legend>Hábitos:</legend>
             <p>Redes Sociais:</p>
@@ -130,7 +131,31 @@
             <input id="favoriteColor" type="color" name="userFavoriteColor">
             <br>
         </fieldset>
+        <br>
 
+        <fieldset>
+            <legend>Comentários:</legend>
+
+            <p>O que você acha da qualidade do serviço?</p>
+
+            <input type="radio" name="userScore" value="otimo">
+            <label for="userScore">Ótimo</label>
+            <br>
+            <input type="radio" name="userScore" value="bom">
+            <label for="userScore">Bom</label>
+            <br>
+            <input type="radio" name="userScore" value="regular">
+            <label for="userScore">Regular</label>
+            <br>
+            <input type="radio" name="userScore" value="ruim">
+            <label for="userScore">Ruim</label>
+
+
+            <p>Deixe seu comentário:</p>
+            <textarea name="comment" placeholder="Duvidas, perguntas, curiosidades?" rows="5" cols="40" maxlength="180">
+            </textarea><br>
+
+        </fieldset>
 
         <button type="submit">Enviar</button>
     </form>

@@ -1,14 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
+    background-color: #f9f9f9;
     font-family: "Work Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 700px;
+}
+
+main {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+img {
+    width: 100px;
+    height: auto;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
 }
 
 
 h1 {
     font-family: "Fjalla One", sans-serif;
-    font-weight: 400;
+    font-weight: 500;
     font-style: normal;
+}
+
+
+fieldset {
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+legend {
+    font-weight: bold;
 
 }

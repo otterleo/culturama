@@ -59,14 +59,14 @@
         <fieldset>
             <legend>Perfil:</legend>
             <p>Gênero</p>
-            <input type="radio" name="userGender" value="feminino">
-            <label for="userGender">Feminino</label>
+            <input type="radio" id="feminino" name="userGender" value="feminino">
+            <label for="feminino">Feminino</label>
 
-            <input type="radio" name="userGender" value="masculino">
-            <label for="userGender">Masculino</label>
+            <input type="radio" id="masculino" name="userGender" value="masculino">
+            <label for="masculino">Masculino</label>
 
-            <input type="radio" name="userGender" value="naoInformado">
-            <label for="userGender">Prefiro não informar</label>
+            <input type="radio" id="naoInformar" name="userGender" value="naoInformado">
+            <label for="naoInformar">Prefiro não informar</label>
             <br>
             <label for="maritalStatus">Estado civil:</label>
             <select name="maritalStatus">
@@ -121,7 +121,7 @@
             <input id="instagram" type="checkbox" name="social" value="instagram">
             <label for="instagram">Instagram</label>
             <br>
-            <input id="instagram" type="checkbox" name="social" value="linkedin">
+            <input id="linkedin" type="checkbox" name="social" value="linkedin">
             <label for="linkedin">LinkedIn</label>
             <br>
             <input id="twitter" type="checkbox" name="social" value="twitter">
@@ -145,16 +145,15 @@
             <br>
         </fieldset>
         <br>
-
         <fieldset>
             <legend>Comentários:</legend>
 
             <p>O que você acha da qualidade do serviço?</p>
 
-            <input typ.e="radio" name="userScore" value="otimo">
+            <input type="radio" name="userScore" value="otimo">
             <label for="userScore">Ótimo</label>
             <br>
-            <input type="radio" name="userScore" value="bom">
+            <input type="radio" id="bom" name="userScore" value="bom">
             <label for="userScore">Bom</label>
             <br>
             <input type="radio" name="userScore" value="regular">
@@ -170,8 +169,23 @@
 
         </fieldset>
 
+
+
+        <fieldset>
+            <legend>Confirmações</legend>
+
+            <input type="checkbox" id="lgpdTerm" name="userLgpd" value="accepted">
+            <label for="lgpdTerm">Eu aceito participar da pesquisa.</label>
+            <br>
+
+            <input type="checkbox" id="result" name="userResult" value="accepted">
+            <label for="result">Eu desejo receber os resultados da pesquisa por e-mail.</label>
+
+        </fieldset>
+
+
         <button type="submit">Enviar</button>
-        <button type="submit">Reset</button>
+        <button type="reset">Limpar</button>
 
     </form>
 

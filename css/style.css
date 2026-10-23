@@ -42,6 +42,7 @@ h1 {
     font-family: "Fjalla One", sans-serif;
     font-weight: 500;
     font-style: normal;
+    text-align: center;
 }
 
 
@@ -96,13 +97,19 @@ input[type="color"] {
 
 input:valid,
 select:valid,
-textarea:valid {
+textarea:valid,
+number:valid,
+text:valid,
+date:valid {
     border-color: green;
 }
 
 input:invalid,
 select:invalid,
-textarea:invalid {
+textarea:invalid,
+number:valid,
+text:valid,
+date:valid {
     border-color: red;
 }
 
@@ -120,7 +127,6 @@ button {
 button:hover {
     background-color: forestgreen;
     color: whitesmoke;
-
 }
 
 button[type="reset"]:hover {
